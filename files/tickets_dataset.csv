@@ -1,0 +1,141 @@
+text,category
+"I was charged twice for my subscription this month, please refund the extra amount",Billing
+"My invoice shows a wrong amount, can you correct it and resend it",Billing
+"I have not received my refund even though it was approved two weeks ago",Billing
+"Why was my credit card charged when I already cancelled my plan",Billing
+"Please update my billing address before the next invoice is generated",Billing
+"I want to downgrade my plan and get a prorated refund for this cycle",Billing
+"The payment failed but the amount was still deducted from my account",Billing
+"Can I get a copy of my last three invoices for tax purposes",Billing
+"I was billed for a premium plan but I only signed up for the free trial",Billing
+"My subscription renewed automatically and I want a refund since I forgot to cancel",Billing
+"There is a duplicate charge on my credit card statement from your company",Billing
+"I need help understanding the extra fee added to my bill this month",Billing
+"The discount coupon I applied was not reflected in the final invoice amount",Billing
+"Please cancel my subscription and confirm no further charges will be made",Billing
+"I upgraded my plan but I am still being charged the old price",Billing
+"How do I update my payment method, my current card has expired",Billing
+"I was charged in the wrong currency and the amount is much higher than expected",Billing
+"Requesting an itemized invoice breakdown for my annual subscription",Billing
+"My account shows a pending charge that has not cleared for five days",Billing
+"I cancelled last month but was still billed for this month, please refund",Billing
+"The app crashes every time I try to open the dashboard after login",Technical
+"I am getting a 500 internal server error when I submit the form",Technical
+"The mobile app is stuck on the loading screen and never opens",Technical
+"I cannot log in even though my username and password are correct",Technical
+"The website is down and showing a blank page for the last hour",Technical
+"File uploads keep failing with a timeout error on the settings page",Technical
+"I am unable to reset my password, the reset link is not working",Technical
+"The API is returning a 404 error for an endpoint that used to work",Technical
+"My data did not sync between the desktop app and the mobile app",Technical
+"The export to CSV feature throws an error every time I click it",Technical
+"Push notifications stopped working after the latest app update",Technical
+"The search bar returns no results even for items I know exist",Technical
+"I keep getting logged out automatically every few minutes",Technical
+"The dashboard charts are not loading and just show a spinner forever",Technical
+"Integration with our third party tool broke after your last release",Technical
+"The app is extremely slow and takes minutes to load a simple page",Technical
+"I am seeing a blank white screen after the recent software update",Technical
+"Two factor authentication codes are not being delivered to my phone",Technical
+"The system throws a null pointer exception when I try to save changes",Technical
+"Video calls keep disconnecting randomly during meetings on the platform",Technical
+"I would like to check my remaining leave balance for this year",HR
+"How do I apply for parental leave and what documents are required",HR
+"Can you clarify the company policy on remote work days per week",HR
+"I have not received my salary slip for last month yet",HR
+"What is the process to raise a reimbursement claim for travel expenses",HR
+"I want to update my emergency contact details in the HR system",HR
+"When will the annual performance appraisal cycle begin this year",HR
+"I need a letter confirming my employment for a visa application",HR
+"How many casual leaves am I entitled to as a new employee",HR
+"I would like to report a concern regarding workplace harassment",HR
+"Can someone help me enroll in the company health insurance plan",HR
+"What is the notice period required if I want to resign",HR
+"I did not receive my joining bonus that was promised in the offer letter",HR
+"How do I update my bank account details for salary credit",HR
+"Is there a policy for sabbatical leave after five years of service",HR
+"I want to know the process for internal job transfers between teams",HR
+"My provident fund statement seems to be missing recent contributions",HR
+"Can you share the holiday calendar for the upcoming year",HR
+"I need to schedule a one on one meeting with HR regarding my role",HR
+"What documents do I need to submit for my background verification",HR
+"Do you offer any discounts for students or non profit organizations",General
+"What are your customer support working hours and time zone",General
+"Can you tell me more about the features included in the premium plan",General
+"I would like to provide feedback about my overall experience with your product",General
+"Is there a mobile app available for both Android and iOS devices",General
+"How can I get in touch with your sales team for a demo",General
+"What languages does your platform currently support",General
+"I am just exploring your product and want to know if there is a free trial",General
+"Do you have any documentation or tutorials for new users",General
+"Can you share more information about your data privacy practices",General
+"I wanted to say thank you, your product has been really helpful for our team",General
+"What is the difference between the basic and enterprise plans",General
+"Are there any upcoming webinars or events hosted by your company",General
+"How do I recommend a new feature that I think would improve the product",General
+"I am curious about your company history and when it was founded",General
+"Do you have partnerships with any other software providers",General
+"Can I get a general overview of how your product works before signing up",General
+"What is your policy on data retention after account deletion",General
+"I would like to know more about your community forum and how to join",General
+"General question about which industries your product is best suited for",General
+"I need to know how many sick leaves I can carry forward to next year",HR
+"Please share the maternity leave policy and how to apply for it",HR
+"My monthly payslip has an incorrect tax deduction, please review",HR
+"How do I submit my medical reimbursement bills for approval",HR
+"I want to change my department, who do I contact for an internal transfer",HR
+"Can HR confirm my last working day after I submitted my resignation",HR
+"I have not been added to the new team's payroll yet",HR
+"What is the procedure to file a complaint against a colleague",HR
+"I need my experience certificate for a new job application",HR
+"Please update my designation in the HR records after my promotion",HR
+"I want to check the status of my leave encashment request",HR
+"Can you tell me the eligibility criteria for the annual bonus",HR
+"My onboarding paperwork is still pending, please help me complete it",HR
+"I would like details about the employee referral bonus program",HR
+"How do I apply for a work from home exemption for medical reasons",HR
+"The payroll system shows my joining date incorrectly",HR
+"I did not receive the appointment letter after accepting the offer",HR
+"Please guide me on the process for extending my probation review",HR
+"Can I get details on the gratuity policy after five years of service",HR
+"I want to raise a query about my provident fund withdrawal",HR
+"What is your refund policy if I am not satisfied with the product",General
+"Can you share your company address for our records",General
+"Do you provide onboarding training sessions for new customers",General
+"I am interested in becoming a reseller of your product, who should I contact",General
+"Can you explain the difference between your monthly and yearly pricing",General
+"Is there a referral program where I can earn credits for inviting friends",General
+"I would like a general walkthrough of your product before making a decision",General
+"Do you support integration with common accounting software",General
+"What security certifications does your platform currently hold",General
+"Can I speak to someone about a potential partnership opportunity",General
+"I read about a new feature online, when will it be available to all users",General
+"Do you offer a public roadmap of upcoming features",General
+"I want to know more about your uptime guarantee and service level agreement",General
+"Can you share case studies of companies similar to ours using your product",General
+"Is customer support available through live chat or only email",General
+"What is included in the enterprise plan that is not in the standard plan",General
+"I am comparing your tool with a competitor, what makes you different",General
+"Do you have an affiliate program for content creators",General
+"Can I schedule a call to discuss custom pricing for a large team",General
+"General inquiry about whether your platform is GDPR compliant",General
+"My annual plan renewed at a higher price than what was advertised",Billing
+"I need an updated quote before renewing my enterprise contract",Billing
+"The tax amount on my invoice looks incorrect for my region",Billing
+"I was charged a late fee even though I paid before the due date",Billing
+"Please explain what the extra service charge on my bill is for",Billing
+"I want to switch from monthly to annual billing, will I get a discount",Billing
+"My free trial ended but I was charged the full annual amount instantly",Billing
+"Can you waive the cancellation fee since I never used the service",Billing
+"I need a refund because the service was down for most of the billing cycle",Billing
+"The invoice email never arrived even though the payment went through",Billing
+"The login page just keeps spinning and never lets me sign in",Technical
+"I get a permission denied error whenever I try to access my files",Technical
+"The app freezes completely whenever I try to upload a large file",Technical
+"Our webhook stopped receiving events after the recent deployment",Technical
+"I am getting a database connection error on the reporting page",Technical
+"The mobile app force closes immediately after opening on Android",Technical
+"None of the buttons on the settings page respond when clicked",Technical
+"The scheduled report did not run and no error was logged anywhere",Technical
+"I am locked out of my account after too many failed login attempts",Technical
+"The chart export downloads a corrupted file every single time",Technical
